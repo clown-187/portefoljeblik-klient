@@ -1,0 +1,9 @@
+{
+  "client_id": "https://clown-187.github.io/portefoljeblik-klient/endavu-klient.json",
+  "client_name": "Porteføljeblik",
+  "redirect_uris": ["https://moonshot-nuc.taile54aa9.ts.net:10001/api/endavu/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "assets:read portfolio:read"
+}
